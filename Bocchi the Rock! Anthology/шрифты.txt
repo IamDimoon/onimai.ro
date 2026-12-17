@@ -1,0 +1,16 @@
+Основые шрифты для песов и не толькоо
+
+Икуё Кита - v_Blambot Casual (Regular)
+Рё Ямада - IrinaCTT (Normal)
+Ниджика Идзичи - CC Meanwhile (Regular)
+Хитори Гото:
+Если дрожит и волнуется - el_CCEvilSchemes (Regular)
+Если более нейтральный/нормальный - laCartoonerie (Regular)
+Если кричит или выкрикивает(?) - CCTimSaleBrush (Italic)
+Сестра Гото - Jakob.kz (Bold)
+
+
+Если персы волнуются то - el_CCEvilSchemes (Regular) или S_Simpsonfont
+Кричат или громкие звуки - CCTimSaleBrush (Italic) ИЛИ DS Eraser2
+
+Автор главы - Impact (Regular)
